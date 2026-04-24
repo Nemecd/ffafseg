@@ -10,6 +10,13 @@
 body {
   padding-top: var(--navbar-height);
 }
+html, body {
+  overflow-x: hidden;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
 #preloader {
   position: fixed;
   width: 100%;
@@ -123,8 +130,16 @@ body {
 
 .member-card img {
   width: 100%;
-  height: 260px;
+  height: auto; 
   object-fit: cover;
+  object-position: center top;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+@media (max-width: 768px) {
+  .member-card img {
+    height: 200px;
+  }
 }
 
 .member-card:hover {
