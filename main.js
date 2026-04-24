@@ -39,3 +39,24 @@ const observer = new IntersectionObserver(entries => {
 });
 
 observer.observe(section);
+
+window.addEventListener("load", function () {
+  hidePreloader();
+});
+
+// Fallback (very important)
+setTimeout(() => {
+  hidePreloader();
+}, 3000);
+
+function hidePreloader() {
+  const preloader = document.getElementById("preloader");
+  if (preloader) {
+    preloader.style.opacity = "0";
+    preloader.style.transition = "0.5s";
+
+    setTimeout(() => {
+      preloader.style.display = "none";
+    }, 500);
+  }
+}

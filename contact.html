@@ -8,15 +8,35 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
-    
+
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
       rel="stylesheet"
     />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="image/favicon 32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="image/favicon 16x16.png"
+    />
   </head>
   <body>
+   <!-- PRELOADER -->
+<div id="preloader">
+  <img src="image/bbb.png" alt="Logo" class="preloader-logo">
+</div>
+
     <!-- NAVBAR -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 fixed-top shadow-sm">
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white py-3 fixed-top shadow-sm"
+    >
       <div class="container">
         <!-- LOGO + NAME -->
         <a class="navbar-brand d-flex align-items-center" href="#">
@@ -70,7 +90,7 @@
             <div class="contact-card">
               <i class="bi bi-geo-alt-fill"></i>
               <h5>Address</h5>
-              <p>Enugu, Nigeria</p>
+              <p>206 Upper Nike Road, Abakpa-Nike, Enugu, Nigeria</p>
             </div>
           </div>
 
@@ -86,7 +106,7 @@
             <div class="contact-card">
               <i class="bi bi-telephone-fill"></i>
               <h5>Phone</h5>
-              <p>+234 800 000 0000</p>
+              <p>+234 7045856139</p>
             </div>
           </div>
         </div>
@@ -157,9 +177,8 @@
           <div class="col-md-4">
             <h5 class="fw-bold">Forum of Former Appointees</h5>
             <p class="text-light">
-              A network of former Appointees to South East Governors,
-              committed to leadership, policy development, and regional
-              progress.
+              A network of former Appointees to South East Governors, committed
+              to leadership, policy development, and regional progress.
             </p>
           </div>
 
@@ -167,11 +186,11 @@
           <div class="col-md-2">
             <h6 class="fw-bold">Quick Links</h6>
             <ul class="list-unstyled">
-              <li><a href="#">Home</a></li>
-              <li><a href="#">About Us</a></li>
-              <li><a href="#">Programs</a></li>
-              <li><a href="#">News</a></li>
-              <li><a href="#">Contact</a></li>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="programs.html">Programs</a></li>
+              <li><a href="news.html">News</a></li>
+              <li><a href="contact.html">Contact</a></li>
             </ul>
           </div>
 
@@ -189,9 +208,9 @@
           <!-- CONTACT -->
           <div class="col-md-3">
             <h6 class="fw-bold">Contact</h6>
-            <p class="mb-1">Enugu, Nigeria</p>
+            <p class="mb-1">206 Upper Nike Road, Abakpa-Nike, Enugu, Nigeria</p>
             <p class="mb-1">info@forum.org</p>
-            <p class="mb-2">+234 800 000 0000</p>
+            <p class="mb-2">+234 7045856139</p>
 
             <!-- SOCIAL ICONS -->
             <div class="footer-social">
@@ -207,12 +226,42 @@
 
         <div class="text-center">
           <p class="mb-0">
-            © 2026 Forum of Former Appointees to South East Governors. All Rights
-            Reserved.
+            © 2026 Forum of Former Appointees to South East Governors. All
+            Rights Reserved.
           </p>
         </div>
       </div>
     </footer>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script>
+      AOS.init({
+        duration: 1000, // animation speed
+        once: true, // animate only once
+      });
+    </script>
+    <script>
+      window.addEventListener("load", function () {
+  hidePreloader();
+});
+
+// Fallback (very important)
+setTimeout(() => {
+  hidePreloader();
+}, 3000);
+
+function hidePreloader() {
+  const preloader = document.getElementById("preloader");
+  if (preloader) {
+    preloader.style.opacity = "0";
+    preloader.style.transition = "0.5s";
+
+    setTimeout(() => {
+      preloader.style.display = "none";
+    }, 500);
+  }
+}
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
